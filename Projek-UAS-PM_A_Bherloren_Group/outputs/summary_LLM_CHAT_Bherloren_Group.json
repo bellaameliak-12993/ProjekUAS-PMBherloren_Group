@@ -1,0 +1,66 @@
+{
+  "kelas": "A",
+  "kelompok": "Bherloren_Group",
+  "bot_name": "BherlorenBot",
+  "base_model": "gpt2-medium (355M)",
+  "parameters_million": 354.8,
+  "dataset": {
+    "source": "https://huggingface.co/datasets/yahma/alpaca-cleaned/resolve/main/alpaca_data_cleaned.json",
+    "train": 1670,
+    "val": 200,
+    "test": 200,
+    "custom_examples": 35
+  },
+  "training": {
+    "epochs": 3,
+    "batch_size": 4,
+    "peak_lr": 5e-05,
+    "minutes": 7.46,
+    "initial_train_loss": 2.3327,
+    "initial_val_loss": 2.3503,
+    "final_train_loss": 1.4609,
+    "final_val_loss": 1.865,
+    "best_val_loss": 1.8896,
+    "test_loss": 1.859
+  },
+  "evaluation": {
+    "judge": "hf-local:Qwen/Qwen2.5-1.5B-Instruct",
+    "n_total": 200,
+    "n_valid": 200,
+    "n_invalid": 0,
+    "mean": 3.205,
+    "median": 4.0,
+    "std": 1.822,
+    "min": 0,
+    "max": 5,
+    "ci95": [
+      2.952,
+      3.458
+    ],
+    "pct_score_ge_3": 75.0,
+    "pct_score_ge_4": 61.0,
+    "mean_invalid_as_zero": 3.205,
+    "mean_scaled_0_100": 64.1,
+    "distribution": {
+      "0": 40,
+      "1": 5,
+      "2": 5,
+      "3": 28,
+      "4": 68,
+      "5": 54
+    },
+    "invalid_status": {},
+    "retried": 0,
+    "mean_by_input": {
+      "dengan_input": 3.452,
+      "tanpa_input": 2.991
+    },
+    "pearson_score_vs_token_f1": 0.256
+  },
+  "files": {
+    "model": "MODEL_LLM_CHAT_Bherloren_Group.h5",
+    "predictions": "outputs/test_predictions_LLM_CHAT_Bherloren_Group.json",
+    "evaluation": "outputs/evaluation_LLM_CHAT_Bherloren_Group.json",
+    "scenarios": "outputs/chat_scenarios_LLM_CHAT_Bherloren_Group.json"
+  }
+}

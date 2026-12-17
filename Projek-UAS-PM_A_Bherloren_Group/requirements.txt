@@ -1,0 +1,10 @@
+# Dependensi aplikasi Streamlit (Streamlit Community Cloud, Python 3.12)
+# PyTorch versi CPU dipakai supaya proses build ringan (server Streamlit Cloud tidak punya GPU)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+streamlit>=1.50
+tiktoken>=0.7
+h5py>=3.10
+numpy>=1.26
+huggingface_hub>=0.23
+requests>=2.31

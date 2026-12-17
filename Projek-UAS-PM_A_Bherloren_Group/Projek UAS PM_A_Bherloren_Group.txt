@@ -1,0 +1,10 @@
+Projek UAS Pembelajaran Mendalam - Fine-Tuning LLM + Chat Application
+Kelas    : A
+Kelompok : Bherloren_Group
+Chatbot  : BherlorenBot (GPT-2 Medium 355M, instruction fine-tuning)
+
+Link GitHub (publik)  : https://github.com/bellaameliak-12993/Projek-UAS-PM_A_Bherloren/tree/main/Projek-UAS-PM_A_Bherloren
+Link Dataset          : https://huggingface.co/datasets/yahma/alpaca-cleaned
+Dataset hasil olahan  : https://github.com/bellaameliak-12993/Projek-UAS-PM_A_Bherloren/blob/main/Projek-UAS-PM_A_Bherloren/data/dataset_LLM_CHAT_Bherloren_Group.json
+Link Model (.h5)      : https://huggingface.co/strAlnn022/bherlorenbot-gpt2-medium
+Link Streamlit Cloud  : https://botbherloren.streamlit.app/
